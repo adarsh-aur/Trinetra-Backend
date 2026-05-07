@@ -10,4 +10,4 @@ router.get('/nodes/:nodeId',  protect, getNode);
 router.get('/alerts',         protect, getAlerts);
 router.get('/metrics',        protect, getMetrics);
 
-module.exports = router;
+module.exports = router;    
